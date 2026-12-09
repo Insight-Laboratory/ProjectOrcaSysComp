@@ -70,9 +70,9 @@
     <prototypes type="systemcomposer.profile.Prototype" uuid="66959f5e-0d99-475a-86fe-01156470264d">
       <appliesTo>Component</appliesTo>
       <componentHeaderColor type="systemcomposer.profile.RGBValueStruct">
-        <BLUE>190</BLUE>
-        <GREEN>113</GREEN>
-        <RED>17</RED>
+        <BLUE>221</BLUE>
+        <GREEN>140</GREEN>
+        <RED>38</RED>
       </componentHeaderColor>
       <icon>MEMORY</icon>
       <p_Name>electricalComponent</p_Name>
@@ -83,6 +83,21 @@
         <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="a5b5f9be-235a-4cc1-a0b7-7a4460d0ccc5"/>
       </propertySet>
       <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="a436731a-69cb-48cb-a608-0bd4a469fc60"/>
+    </prototypes>
+    <prototypes type="systemcomposer.profile.Prototype" uuid="30f93039-b38c-493f-91a6-2ad30eb9ad41">
+      <appliesTo>Port</appliesTo>
+      <connectorLineColor type="systemcomposer.profile.RGBValueStruct">
+        <RED>255</RED>
+      </connectorLineColor>
+      <connectorLineStyle>DOT</connectorLineStyle>
+      <p_Name>laserLine</p_Name>
+      <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="36aa93d3-e670-4d6c-85ab-721644d94fa9"/>
+      <metaAttributes type="mf.zero.meta.AttributeMap" uuid="3fd4462b-5246-4893-b3ea-a972813afd8d"/>
+      <propertySet type="systemcomposer.property.PropertySet" uuid="019dabf3-1d42-40f9-b2cf-d0db93467265">
+        <p_Name>laserLine</p_Name>
+        <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="e5f9923c-f8cc-402d-8ba7-c8a02f3ebc6d"/>
+      </propertySet>
+      <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="fcbf9d07-55b6-4749-a23c-870651a4359b"/>
     </prototypes>
     <prototypes type="systemcomposer.profile.Prototype" uuid="f9527d59-9ead-42be-944c-d18168955073">
       <appliesTo>Component</appliesTo>
@@ -115,6 +130,20 @@
         <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="d953dd41-108c-4d96-8c59-0a9ce1b202a5"/>
       </propertySet>
       <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="95fc45ab-8f50-4011-96cc-3f27b76d4dfc"/>
+    </prototypes>
+    <prototypes type="systemcomposer.profile.Prototype" uuid="6c79abf7-29c6-4e47-8d1d-39468ce769f2">
+      <appliesTo>Port</appliesTo>
+      <connectorLineColor type="systemcomposer.profile.RGBValueStruct">
+        <BLUE>255</BLUE>
+      </connectorLineColor>
+      <p_Name>waterLine</p_Name>
+      <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="4ca1a9d8-881b-44d0-8380-1f1f3df50afb"/>
+      <metaAttributes type="mf.zero.meta.AttributeMap" uuid="e32cb5ae-27f7-47dd-8312-e69952a016b0"/>
+      <propertySet type="systemcomposer.property.PropertySet" uuid="14ce7416-cf8b-4afa-8bca-7f86d7dc55b2">
+        <p_Name>waterLine</p_Name>
+        <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="eab6ab54-1c1b-419a-a83f-bcbd0373fa35"/>
+      </propertySet>
+      <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="07ecea98-5287-41b8-8c57-88d767f63b01"/>
     </prototypes>
     <valueTypes type="systemcomposer.property.BooleanType" uuid="1229c2c1-482d-48a8-9d04-9a6cb56e55a4">
       <p_Name>boolean</p_Name>
@@ -175,11 +204,11 @@
       <min>0</min>
       <p_Name>uint8</p_Name>
     </valueTypes>
-    <p_Name>ASMEEHPVC</p_Name>
+    <p_Name>GeneralStereotypes</p_Name>
     <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="ce64bf48-3a91-44b7-9aa3-2d44542518d5"/>
   </systemcomposer.profile.Profile>
   <systemcomposer.services.proxy.ModelIdentifier type="systemcomposer.services.proxy.ModelIdentifier" uuid="0514b3cc-e3c0-4efd-8489-d591a59c4d46">
-    <URI>ASMEEHPVC</URI>
+    <URI>GeneralStereotypes</URI>
     <modelType>PROFILE_MODEL</modelType>
   </systemcomposer.services.proxy.ModelIdentifier>
   <systemcomposer.property.UnitQueryClientWrapper type="systemcomposer.property.UnitQueryClientWrapper" uuid="4ae04578-3a85-4077-99cc-88900ede2499"/>
